@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.idea/
+downloads/
+*.part
+manifest.jsonl
+wayback_*.csv
+wayback_*.txt
